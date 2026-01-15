@@ -8,15 +8,6 @@ I help companies and non-profits identify and resolve operational failures — t
 
 ---
 
-### 🔨 What I'm Building
-
-**[Equitalent](https://agicon.be)** — Rethinking hiring to recognize talent beyond conventional patterns. Designing systems that work for neurodivergent individuals and people with disabilities, not despite them.
-
-**[Clareo](https://agicon.be)** — Making AI accessible to non-technical users through hidden-layer prompt design. Power without complexity.
-
-**[Access Granted](https://agicon.be)** — Podcast & community exploring inclusion and accessibility in digital systems.
-
-**Personal AI Infrastructure** — My own AI assistant ecosystem. Custom skills, memory, and tools that understand my context.
 
 ---
 
